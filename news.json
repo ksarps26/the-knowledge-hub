@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-22T10:53:21.518731+00:00",
+  "generated_at": "2026-12-22T10:59:28.321468+00:00",
   "item_count": 544,
   "items": [
+    {
+      "category": "health",
+      "category_label": "Health",
+      "title": "A&E waiting times target missed ahead of busy festive period",
+      "summary": "Figures for the week ending 13 December showed just 57.6% of patients were dealt with within four hours.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg556dypyyro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T10:57:35+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
     {
       "category": "science",
       "category_label": "Science",
@@ -685,42 +694,6 @@
       "url": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
       "published": "2026-12-22T00:01:02+00:00",
       "source": "ft.com"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "Job satisfaction trends need a closer look",
-      "summary": "",
-      "url": "https://www.nature.com/articles/d41586-026-04182-w",
-      "published": "2026-12-22T00:00:00+00:00",
-      "source": "nature.com"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "Scientific responsibility does not end at publication",
-      "summary": "",
-      "url": "https://www.nature.com/articles/d41586-026-04183-9",
-      "published": "2026-12-22T00:00:00+00:00",
-      "source": "nature.com"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "What is the function of consciousness? The answer could shape AI",
-      "summary": "",
-      "url": "https://www.nature.com/articles/d41586-026-04185-7",
-      "published": "2026-12-22T00:00:00+00:00",
-      "source": "nature.com"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "Journals mustn’t penalize authors who use AI for language support",
-      "summary": "",
-      "url": "https://www.nature.com/articles/d41586-026-04184-8",
-      "published": "2026-12-22T00:00:00+00:00",
-      "source": "nature.com"
     },
     {
       "category": "science",
@@ -1443,15 +1416,6 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "category": "health",
-      "category_label": "Health",
-      "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
-      "summary": "The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.",
-      "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T06:31:12+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "category": "investing",
       "category_label": "Investing",
       "title": "Dealing with the stronger dollar",
@@ -1619,6 +1583,42 @@
       "title": "Artifical general intelligence is coming: taming it will require democratic reforms",
       "summary": "",
       "url": "https://www.nature.com/articles/d41586-026-04045-4",
+      "published": "2026-12-21T00:00:00+00:00",
+      "source": "nature.com"
+    },
+    {
+      "category": "science",
+      "category_label": "Science",
+      "title": "Microbe mug shots: what drawing cartoons taught me about communicating science",
+      "summary": "",
+      "url": "https://www.nature.com/articles/d41586-026-03477-2",
+      "published": "2026-12-21T00:00:00+00:00",
+      "source": "nature.com"
+    },
+    {
+      "category": "science",
+      "category_label": "Science",
+      "title": "Template-based RNA structure prediction advanced through a blind code competition",
+      "summary": "",
+      "url": "https://www.nature.com/articles/s41592-026-03293-6",
+      "published": "2026-12-21T00:00:00+00:00",
+      "source": "nature.com"
+    },
+    {
+      "category": "science",
+      "category_label": "Science",
+      "title": "Navigating eDNA aftercare for biodiversity conservation monitoring and research: guidance for practitioners",
+      "summary": "",
+      "url": "https://www.nature.com/articles/s44185-026-00188-9",
+      "published": "2026-12-21T00:00:00+00:00",
+      "source": "nature.com"
+    },
+    {
+      "category": "science",
+      "category_label": "Science",
+      "title": "Reimagining competition, incentives and collaboration for environmentally responsible science",
+      "summary": "",
+      "url": "https://www.nature.com/articles/s42254-026-01016-6",
       "published": "2026-12-21T00:00:00+00:00",
       "source": "nature.com"
     }
