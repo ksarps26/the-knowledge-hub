@@ -1,7 +1,70 @@
 {
-  "generated_at": "2026-12-22T11:32:55.682557+00:00",
-  "item_count": 545,
+  "generated_at": "2026-12-22T11:46:16.467767+00:00",
+  "item_count": 547,
   "items": [
+    {
+      "category": "business",
+      "category_label": "Business",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T11:42:30+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T11:40:09+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "education",
+      "category_label": "UK Education",
+      "title": "Guidance: Postgraduate teaching apprenticeships: funding manual",
+      "summary": "Postgraduate teaching apprenticeship funding manual for initial teacher training (ITT) places for schools and ITT providers.",
+      "url": "https://www.gov.uk/government/publications/postgraduate-teaching-apprenticeships-funding-manual",
+      "published": "2026-12-22T11:31:01+00:00",
+      "source": "gov.uk"
+    },
+    {
+      "category": "education",
+      "category_label": "UK Education",
+      "title": "Guidance: Initial teacher training (ITT) bursary: funding manual",
+      "summary": "A training bursary guide for schools and ITT providers.",
+      "url": "https://www.gov.uk/government/publications/initial-teacher-training-itt-bursary-funding-manual",
+      "published": "2026-12-22T11:30:54+00:00",
+      "source": "gov.uk"
+    },
+    {
+      "category": "education",
+      "category_label": "UK Education",
+      "title": "Guidance: School Direct (salaried): funding manual",
+      "summary": "The funding manual for initial teacher training (ITT) places for schools and ITT providers.",
+      "url": "https://www.gov.uk/government/publications/school-direct-salaried-funding-manual",
+      "published": "2026-12-22T11:30:41+00:00",
+      "source": "gov.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Legia Warsaw fans avoid jail over Villa clashes",
+      "summary": "The eight have been sentenced over clashes in 2023 that left four police officers injured in Birmingham.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T11:29:06+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "MPs say poorest households should get up to £250 extra winter fuel bill help to offset ‘grossly unfair’ flaws in government’s scheme – UK politics live",
+      "summary": "Plans for the Household Energy Payment will see almost three quarters of a million homes that need it miss out Andy Burnham has confirmed that he wants his new version of the House of Lords to be elected on the basis of a regional list system. In his interview with the Parenting Hell with Rob Beckett and Josh Widdicombe podcast, which went online this morning , Burnham gave a bit more detail of how he would like a new Senate of the Nations and Regions – the body he wants to set up to replace the Lords – to be elected. The parties would have lists of people. You have votes for the House of Commons, ordinary first past the post. Then, from thos",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+      "published": "2026-12-22T11:28:57+00:00",
+      "source": "theguardian.com"
+    },
     {
       "category": "sport",
       "category_label": "Sport",
@@ -10,6 +73,15 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cm6225xwgew3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T11:23:57+00:00",
       "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Mohammed Hassan jailed for eight years after sexually assaulting Joanne Young – latest updates",
+      "summary": "The judge says he considers this an ‘exceptional case which requires a sentence above the top of the sentencing range’ Before passing his sentence, Mr Justice Saini mentioned the difficulties faced by police and the courts in tracking down the internet history central to a case of this nature. “I commented yesterday on how Mr Young’s offending was driven by the internet and callings within it,” the judge said. I am sure the police and CPS did their best with Grindr to obtain full details of the conversations you had with Mr Young. These are incomplete. But if the problem of internet-arranged abuse of women is to be addressed, those who provid",
+      "url": "https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+      "published": "2026-12-22T11:21:42+00:00",
+      "source": "theguardian.com"
     },
     {
       "category": "sport",
@@ -23,10 +95,10 @@
     {
       "category": "geopolitics",
       "category_label": "World affairs",
-      "title": "Mohammed Hassan jailed for eight years after sexually assaulting Joanne Young – latest updates",
-      "summary": "The judge says he considers this an ‘exceptional case which requires a sentence above the top of the sentencing range’ Before passing his sentence, Mr Justice Saini mentioned the difficulties faced by police and the courts on tracking down the internet history central to a case of this nature. “I commented yesterday on how Mr Young’s offending was driven by the internet and callings within it,” the judge said. I am sure the police and CPS did their best with Grindr to obtain full details of the conversations you had with Mr Young. These are incomplete. But if the problem of internet-arranged abuse of women is to be addressed, those who provid",
-      "url": "https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-      "published": "2026-12-22T11:14:54+00:00",
+      "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+      "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era. Uncovered at Mieza near modern-day Naousa, the 150 sq metre floor is made of thousands of tiny natural pebbles and once adorned a fourth century BC banquet hall where Aristotle and the Macedonian elite dined with Alexander. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "published": "2026-12-22T11:19:18+00:00",
       "source": "theguardian.com"
     },
     {
@@ -158,15 +230,6 @@
     {
       "category": "geopolitics",
       "category_label": "World affairs",
-      "title": "MPs say poorest households should get up to £250 extra winter fuel bill help to offset ‘grossly unfair’ flaws in government’s scheme – UK politics live",
-      "summary": "Plans for the Household Energy Payment will see almost three quarters of a million homes that need it miss out The widespread use of artificial intelligence could “blow a £110bn hole” in Britain’s public finances by 2036-37, according to a study that illustrates the potential impact of the technology on tax revenues. Phillip Inman has the story, which is based on this report from the IPPR thinktank. Royal Mail bosses are being summoned before MPs to address a “national scandal” that is leaving some people waiting five weeks to receive post, Lisa O’Carroll reports. Continue reading...",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-      "published": "2026-12-22T10:26:15+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
       "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
       "summary": "Operation under way to relocate more than 170 hikers and staff from Tasman national park by boat and helicopter due to fire threat Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania on Tuesday and an operation is under way to evacuate more than 170 bushwalkers and staff from a national park in Tasmania threatened by fire. Millions of people across the three states faced a day of soaring temperatures as the third major heatwave of the summer swept across swathes of southern Australia. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
@@ -279,15 +342,6 @@
       "summary": "Managers across the Scottish Premiership will be hoping Santa is kind this year as a bizarre season reaches the halfway stage - but what’s on their Christmas lists?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwy884l0m8n8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T09:15:18+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T09:13:47+00:00",
       "source": "feeds.bbci.co.uk"
     },
     {
@@ -496,15 +550,6 @@
       "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
       "published": "2026-12-22T07:00:56+00:00",
       "source": "theguardian.com"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T06:54:51+00:00",
-      "source": "feeds.bbci.co.uk"
     },
     {
       "category": "sport",
@@ -782,6 +827,15 @@
       "title": "Scientific responsibility does not end at publication",
       "summary": "",
       "url": "https://www.nature.com/articles/d41586-026-04183-9",
+      "published": "2026-12-22T00:00:00+00:00",
+      "source": "nature.com"
+    },
+    {
+      "category": "science",
+      "category_label": "Science",
+      "title": "Mapping the exposure of global Pandemic Sciences Research to US public funding contraction and cuts",
+      "summary": "",
+      "url": "https://www.nature.com/articles/s41467-026-80614-5",
       "published": "2026-12-22T00:00:00+00:00",
       "source": "nature.com"
     },
@@ -1566,60 +1620,6 @@
       "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
       "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T05:06:46+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
-      "summary": "Rubin Colwill is different to most footballers - from his throwback playing style to his \"old people\" interests off the field.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T04:24:23+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T00:43:14+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "We're optimistic about the new Spanish government",
-      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T00:27:51+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, i",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-      "published": "2026-12-21T00:19:42+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T00:12:22+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T00:00:44+00:00",
       "source": "feeds.bbci.co.uk"
     }
   ],
