@@ -1,24 +1,1023 @@
 {
-  "generated_at": "2026-12-29T07:34:19.896680+00:00",
-  "item_count": 533,
+  "generated_at": "2026-12-30T07:22:54.845295+00:00",
+  "item_count": 562,
   "items": [
     {
       "category": "geopolitics",
       "category_label": "World affairs",
-      "title": "Trump claims ‘we’re not finished’ after Cuba strikes; UN security council to hold emergency talks – live",
-      "summary": "Some world leaders frame strikes a violation of international law as attacks trigger celebrations in Miami and protests in other cities Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government? Analysis: Trump doubles down on aggressive foreign policy Analysts doubt an all-out war is imminent. Cuba has deployed reservists and militias and the country’s president, Miguel Díaz-Canel , has vowed to turn the island into a “living hell” for invaders, while Donald Trump has shown little appetite for the costly post-conflict nation-building that would be needed. Washington may now hold off on any further ",
-      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "published": "2026-12-29T07:20:58+00:00",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T07:09:20+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
+      "summary": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’ The University of Oxford’s Pitt Rivers Museum is to overhaul its displays next year to end the racist presentation of world cultures as “savage” or “civilised”. In 2027, the museum will start to revamp its display cases to reject the colonial framing of ancient civilisations such as Greece, Rome and China as superior to Indigenous societies, according to its director, Laura Van Broekhoven. Continue reading...",
+      "url": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
+      "published": "2026-12-30T07:00:15+00:00",
       "source": "theguardian.com"
     },
     {
       "category": "geopolitics",
       "category_label": "World affairs",
-      "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
-      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have issued “watch and act” warnings to people in Drumborg and West Sinclair, Kiata east, Gerang Gerang and Kiata, and Corindhap and Rokewood Junction . In SA, the Country Fire Service advised people in the Riverland town of Swan Reach to seek shelter due to an un",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "published": "2026-12-29T07:13:04+00:00",
+      "title": "Chinese MI6 informant jailed in UK for murder could be freed after 18 years",
+      "summary": "Wang Yam, who maintains he had nothing to do with 2006 murder of Allan Chappelow, will face parole hearing in January In a few weeks, a once valued informant for the UK’s foreign intelligence service may finally be released from a British jail. It could be another pivotal moment in the remarkable and troubling story of Wang Yam. Continue reading...",
+      "url": "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed",
+      "published": "2026-12-30T07:00:13+00:00",
       "source": "theguardian.com"
+    },
+    {
+      "category": "health",
+      "category_label": "Health",
+      "title": "Living in my car meant I had to turn down bowel surgery",
+      "summary": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
+      "url": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:38:54+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "business",
+      "category_label": "Business",
+      "title": "Young people have 'important part' in politics",
+      "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+      "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:38:21+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Welsh sport photos of the year 2026",
+      "summary": "BBC Sport looks back at the images that have captured another thrilling year of sport in Wales.",
+      "url": "https://www.bbc.co.uk/sport/articles/cmjeqe3l3x8jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:25:41+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "science",
+      "category_label": "Science",
+      "title": "What is the state of wildlife and nature in the West?",
+      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:20:43+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:20:15+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:15:54+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "health",
+      "category_label": "Health",
+      "title": "Through something utterly traumatic, I found a true passion",
+      "summary": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:14:20+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:10:02+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "'The space mission that's kept me awake at night'",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T06:05:25+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "published": "2026-12-30T06:05:02+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was quoted as saying that a robe worn by lead actor Timothée Chalamet, who plays Paul Atreides, was inspired by a garment worn by the Tibetan spiritual leader. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+      "published": "2026-12-30T05:40:44+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T05:07:00+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T05:02:01+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
+      "summary": "Investors worry that advances in AI and quantum computing could leave wallets open to attack",
+      "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1",
+      "published": "2026-12-30T05:00:24+00:00",
+      "source": "ft.com"
+    },
+    {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+      "summary": "‘Insanely volatile’ trading triggered by geopolitics, speculators and global race for resources",
+      "url": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
+      "published": "2026-12-30T05:00:13+00:00",
+      "source": "ft.com"
+    },
+    {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+      "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
+      "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+      "published": "2026-12-30T05:00:13+00:00",
+      "source": "ft.com"
+    },
+    {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "Biggest hedge funds thrive in banner fundraising year for sector",
+      "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
+      "url": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+      "published": "2026-12-30T05:00:13+00:00",
+      "source": "ft.com"
+    },
+    {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "Year in a word: Chokepoint",
+      "summary": "A narrow waterway in the Gulf proved to be a source of leverage",
+      "url": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
+      "published": "2026-12-30T05:00:13+00:00",
+      "source": "ft.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Lebanon’s video game developers on a quest to remake their country",
+      "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut. In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets. The sun is shining as crowds of protesters face off with the police. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+      "published": "2026-12-30T05:00:11+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample energy needed for thunderstorms”. A cool change arrived in Sydney’s CBD about midday on Wednesday after temperatures had soared into the 30s. In far northern New South Wales, temperatures topped 40C, while they reached the mid-40s across much of Queensland. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+      "published": "2026-12-30T04:36:50+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "China nearing completion of new military runway in disputed South China Sea",
+      "summary": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing cements control over one of the world’s most strategic waterways and projects power across south-east Asia. Recent satellite images show steady construction of a Chinese base on Antelope Reef, less than 200 miles from Vietnam’s coast, which analysts say would strengthen its footprint in an area filled with military bases and outposts. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "published": "2026-12-30T04:00:10+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "business",
+      "category_label": "Business",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T03:43:45+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T03:31:51+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T02:28:36+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T02:07:07+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "business",
+      "category_label": "Business",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T01:40:10+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "Japanese stock market suffers worst year for listings in over a decade",
+      "summary": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013",
+      "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
+      "published": "2026-12-30T01:36:40+00:00",
+      "source": "ft.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T01:33:11+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "education",
+      "category_label": "UK Education",
+      "title": "Newly released government files show concerns over George Best's funeral funding",
+      "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+      "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T01:20:21+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T01:03:49+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
+      "summary": "This blog is now closed. See our full reports: US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s President, Miguel Díaz-Canel, said maintaining relations with Washington would be “intolerable”",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "published": "2026-12-30T00:19:55+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, who sold him to a wealthy American couple . Continue reading...",
+      "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+      "published": "2026-12-30T00:05:50+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+      "summary": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s for the first time in 2027, according to population projections. According to analysis by the accountancy firm PwC, the overall UK population is on track to rise by 47,000 in the year to June 2027, the smallest annual increase this century. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+      "published": "2026-12-30T00:00:10+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "'Be careful what you wish for' - Moyes warns fans",
+      "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T23:54:57+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Cross ends Greaves' dream run as Littler marches on",
+      "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T23:45:50+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+      "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing intense flooding and power outages. On Monday, the nor’easter brought heavy rain, strong winds and snowfall across the Appalachian mountains and parts of New England. In Virginia’s Rockbridge county, two people clearing fallen trees from a roadway were killed when another tree fell on them. A man in a New York suburb died after a tree fell on to his vehicle as he was driving. Continue readi",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+      "published": "2026-12-29T23:41:23+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T23:23:18+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T23:12:26+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
+      "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police investigating the incident. Emergency services were called to the northbound lanes of the bridge following reports of a car fire at about 7.40am on Wednesday. In Australia, the crisis support service Lifeline is 13 11 14 Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+      "published": "2026-12-29T23:05:41+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Title race finely poised after 'not vintage' stalemate",
+      "summary": "It may not have been the festive thriller supporters had hoped for as Linfield and Coleraine played out a goalless draw at Windsor Park in the battle for top spot heading into 2027.",
+      "url": "https://www.bbc.co.uk/sport/articles/c65yyxpgpv7vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T23:03:41+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Donnarumma dropped & Leeds move into top four",
+      "summary": "Donnarumma dropped as City drop points, & Leeds smash Hull 5-0 to move into the Top 4!",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T23:03:00+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+      "summary": "Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law",
+      "url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+      "published": "2026-12-29T23:02:55+00:00",
+      "source": "ft.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Everton left to rue missed chances in goalless draw against Man City",
+      "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T22:58:30+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+      "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T22:32:54+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Wrexham didn't need to lose our cool - Parkinson on Blackburn defeat",
+      "summary": "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwpnj72r0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T22:32:16+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T22:31:51+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Five-star Leeds thrash Hull to move into top four",
+      "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T22:29:08+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Marmoush scores but Tottenham held at home by Brighton",
+      "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T22:29:05+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "'She's world class' - Greaves' historic run is just the start",
+      "summary": "If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T22:21:16+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+      "summary": "How Everton and Man City players rated in their Premier League match.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T22:12:39+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "published": "2026-12-29T22:09:49+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Is O'Neill losing his magic touch? Scottish Premiership key questions",
+      "summary": "What should we look out for in Wednesday's six Scottish Premiership fixtures?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq200gxy4r3jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T22:01:57+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said Tuesday. In a written ruling, Judge J Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the “evils inherent in allowing government to create a monopoly over the dissemination of public information in any form”. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "published": "2026-12-29T21:59:52+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T21:34:32+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December. The latest victim was a 10-year-old girl killed by gunfire in northern Gaza, health officials said on Tuesday. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "published": "2026-12-29T21:16:47+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to restore full functionality to one of the space station’s two external cooling loops, according to a statement from the US space agency. Nasa astronaut Anil Menon and CSA astronaut Joshua Kutryk’s final spacewalk spanned six hours and 27 minutes. During that time, the duo connected four fluid lines to finish installing a spare pump module that would address the affected hardware, which helps r",
+      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "published": "2026-12-29T21:03:34+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "'A phenomenal career' - Republic of Ireland stalwart McClean retires",
+      "summary": "McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T20:36:54+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "technology",
+      "category_label": "Technology",
+      "title": "Tech Life",
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T20:30:00+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+      "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking control of both chambers of Congress on 3 January. During a House Democratic caucus call on Monday, held by party leaders – including the incoming speaker, Hakeem Jeffries – members were “resolute” that they would “need a strong response” moving forward, according to one House Democrat on the call, who spoke on the condition of anonymity. “[The strikes] pissed people off. I",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+      "published": "2026-12-29T20:16:21+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+      "summary": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesday as chillier and windier conditions return to the UK for the final days of 2026. A weather warning for “frequent heavy snow showers and ice” that could cause disruption across much of the Scottish Highlands and part of central Scotland has been issued. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+      "published": "2026-12-29T20:07:37+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T20:00:14+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer",
+      "summary": "Autopsy reveals the officer fired a single deadly shot that hit Olivia Kim Quinn, 50, in the shoulder and chest San Francisco officials have released the autopsy of Olivia Kim Quinn , the educator killed by an off-duty federal officer earlier this month, revealing the officer fired a single deadly shot that hit her in the shoulder and chest. Quinn, a 50-year-old mother of two who worked as a paraeducator at a local high school, was fatally shot on the early evening of 11 December after she got in a conflict on the road with an off-duty Customs and Border Protection (CBP) officer, identified by local media as Christopher Woo . Dashcam video sh",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
+      "published": "2026-12-29T19:33:41+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T19:26:38+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Oxford to appoint Appleton as interim head coach",
+      "summary": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T19:18:47+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+      "summary": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T19:13:29+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+      "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis. The prime minister gave his first statement on Cuba more than 24 hours after Washington launched missile attacks on Havana , saying the UK had seen no evidence to justify the US president’s actions. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+      "published": "2026-12-29T18:57:39+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
+      "summary": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive US attack on Cuba – latest updates Prominent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular war against Iran , reacted skeptically throughout Monday to the Trump administration’s limited strikes on military and naval targets in Cuba, with hosts such as Ben Shapiro questioning the rationale for the attacks. The range of opinions and skepticism reflected the wider schism among Republicans over US foreign policy, in which the isolationalist ‘America First’ philosophy clashes with h",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
+      "published": "2026-12-29T18:55:49+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Man arrested on suspicion of murder of London tennis club chair",
+      "summary": "Melanie Carew, who was found dead in Dulwich Village on Monday, understood to have known suspect A man has been arrested in connection with the murder of the chair of a south-east London tennis club, police have said. Melanie Carew was found dead in a property in Dulwich Village after police were called on Monday afternoon. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
+      "published": "2026-12-29T18:35:34+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "science",
+      "category_label": "Science",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T18:15:14+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "The Stanley Cup winner hoping to take ice hockey to new heights in Scotland",
+      "summary": "BBC Scotland's Scott Mullen talks to Glasgow Clan head coach Jack Skille before the first of two historic ice hockey matches at the Hydro.",
+      "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/ck055l7j9mm1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T18:09:03+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:48:33+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Why did Scottish clubs fail to vote through youth football changes in 2026?",
+      "summary": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
+      "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:30:56+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, according to a report from analytics firm BetInt. The report says 61 newly created Polymarket accounts ‌placed bets worth a total of about $17,000 on a ‌US strike against Cuba, with many making their first and only wagers within an hour ‌of creating their accounts. The accounts stood to collect roughly $143,000 ​as of early Monday, the company said. Co",
+      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "published": "2026-12-29T17:22:00+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Aluko likely to lead Ipswich in next two games",
+      "summary": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:20:53+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Celtic not in 'bad shape' for title run-in - Forrest",
+      "summary": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T16:47:20+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T16:44:33+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Lossiemouth eases to victory in December Hurdle",
+      "summary": "Lossiemouth retains the December Hurdle title with a comfortable win at the final day of the Leopardstown Christmas Festival.",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6n00j917994o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T16:42:48+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "business",
+      "category_label": "Business",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T16:18:28+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "South Africa's Markram fined after bat hits fan",
+      "summary": "South Africa opener Aiden Markram is fined 20 per cent of his match fee after he threw a bat that rebounded and struck an England supporter.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T15:11:28+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Fleming 'learning a lot' from 'different' Brook",
+      "summary": "England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T14:35:57+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T14:27:41+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "summary": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T14:17:07+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "McInnes warns of Dundee threat to Premiership leaders",
+      "summary": "Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T14:03:29+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+      "summary": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
+      "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+      "published": "2026-12-29T14:00:02+00:00",
+      "source": "ft.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+      "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T13:57:24+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T13:52:30+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "US strike on Havana in maps and images",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T13:34:52+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+      "summary": "Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn",
+      "url": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
+      "published": "2026-12-29T13:28:09+00:00",
+      "source": "ft.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "A collective top-order disappointment - SA-England player ratings",
+      "summary": "Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T13:06:40+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had entered Finnish airspace and expressed regret over the incident, blaming a technical malfunction. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "published": "2026-12-29T12:08:45+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Quiz: Test your knowledge of 2026 in rugby league",
+      "summary": "Test your knowledge of the 2026 rugby league season with our end-of-year quiz.",
+      "url": "https://www.bbc.co.uk/sport/rugby-league/articles/c6174477kzgjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T12:08:30+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T11:39:58+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Lions hold off late Giants surge for 17-10 victory",
+      "summary": "The Detroit Lions hold off the New York Giants for a 17-10 victory in week 16 of the NFL.",
+      "url": "https://www.bbc.co.uk/sport/american-football/videos/cw2334g7y0xko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T11:23:14+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T11:22:35+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T11:19:52+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "US takes record share of private capital fundraising despite Trump turbulence",
+      "summary": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026",
+      "url": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+      "published": "2026-12-29T11:00:02+00:00",
+      "source": "ft.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
+      "summary": "A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T10:34:07+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Konate on Liverpool exit and wanting to become best in the world",
+      "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T10:11:39+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "technology",
+      "category_label": "Technology",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "published": "2026-12-29T10:00:00+00:00",
+      "source": "technologyreview.com"
+    },
+    {
+      "category": "technology",
+      "category_label": "Technology",
+      "title": "Four predictions for cybersecurity in 2027",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "published": "2026-12-29T10:00:00+00:00",
+      "source": "technologyreview.com"
+    },
+    {
+      "category": "economics",
+      "category_label": "Economics",
+      "title": "Minutes of the Standards Advisory Panel - November 2026",
+      "summary": "The latest meeting of the Standards Advisory Panel (SAP)",
+      "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+      "published": "2026-12-29T09:52:26+00:00",
+      "source": "bankofengland.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Australian rules player Impey dies in boat accident",
+      "summary": "Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.",
+      "url": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T09:48:37+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+      "summary": "Damaging winds usher in cool change as Victorian SES registers nearly 1,000 calls for assistance in just six hours Follow our Australia politics live blog for latest updates A cool change sweeping across southern Victoria has brought damaging winds of more than 100 km/h, toppling hundreds of trees and branches and cutting power to 37,000 homes and businesses across central and western parts of the state. The Victorian State Emergency Service (SES) said it had received 945 requests for assistance in the six hours to shortly before 8pm on Tuesday. Of those, 776 were calls to help with trees down and 144 were for building damage. Continue readin",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "published": "2026-12-29T09:24:16+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "'Hibs eye Tottenham centre-back Dorrington' - gossip",
+      "summary": "Hibernian are linked with Alfie Dorrington with the centre-back reportedly poised to leave Tottenham Hotspur, while Besiktas are said to still be interested in Nicolas Raskin while wanting to offload Vaclav Cerny.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T09:12:12+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+      "summary": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T08:59:30+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "geopolitics",
+      "category_label": "World affairs",
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone. A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet to be identified, were struck by the jetski at Altona beach, in Melbourne’s south-west, on Monday. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "published": "2026-12-29T08:56:50+00:00",
+      "source": "theguardian.com"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "The potential striker signings that could save a club's season",
+      "summary": "BBC Sport looks at some of the strikers who could be available this January.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T08:21:46+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "science",
+      "category_label": "Science",
+      "title": "Wildlife shelter to honour farmer",
+      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T08:11:52+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "Listen: Why do Celtic's numbers not add up? And what now for Hibs?",
+      "summary": "Scottish Footbal Debrief - Celtic's statistical puzzle and Hibs' struggle for goals.",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwhpmk?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T08:00:00+00:00",
+      "source": "feeds.bbci.co.uk"
+    },
+    {
+      "category": "sport",
+      "category_label": "Sport",
+      "title": "The amateur goalkeepers with millions of online fans",
+      "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T07:32:00+00:00",
+      "source": "feeds.bbci.co.uk"
     },
     {
       "category": "health",
@@ -66,27 +1065,9 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
-      "summary": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morning. Across the world, thousands of people have been out on the streets to protest against, once more, the military actions of the United States. Holding “Hands off Cuba” signs, or in some cases, burning American flags, demonstrators from Berlin to Bogotá have rallied to condemn airstrikes on Havana, where US fighter jets dropped 32 bombs in the early hours of Monday. President Donald Trump described the US attack on Cuba, the most significant sin",
-      "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
-      "published": "2026-12-29T06:40:41+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T06:35:48+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "category": "business",
       "category_label": "Business",
-      "title": "Cost of living increases raise debt concerns",
+      "title": "Cost of living increases debt concerns",
       "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
       "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-29T06:28:44+00:00",
@@ -99,69 +1080,6 @@
       "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures. The war-torn country is expected to add enough new wind and solar projects to power the equivalent of almost 2m Ukrainian homes this year as it races to replace the energy infrastructure destroyed by Russian strikes. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
       "published": "2026-12-29T06:00:42+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge",
-      "summary": "NHS data from previous years shows rises in hospital admissions for heart issues on 30 and 31 December Millions of Britons have been urged to look out for symptoms of heart attacks and cardiac arrests, as figures show a surge in cases in the last 48 hours of the year. On average, there were 275 hospital admissions for these issues on 30 and 31 December in 2024 and 2025, up 19% on the daily average for the rest of the year, according to NHS data. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/29/nhs-heart-attack-cardiac-arrest-symptoms-seasonal-surge",
-      "published": "2026-12-29T06:00:42+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-      "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died AFL player Jarman Impey has been remembered as a “deeply loved husband and father” and one of the the footy world’s “very best” following his death in a boating accident on the Murray River. Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-      "published": "2026-12-29T05:53:47+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-      "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government. The UN security council was to hold an emergency meeting at the request of Russia and China as they and much of the world condemned the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
-      "published": "2026-12-29T05:34:15+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T05:18:53+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T05:11:42+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
-      "summary": "People in England hit by ‘double whammy’ of ‘shrinking social worlds’, particularly in deprived areas, say experts Andy Burnham’s pledge to reverse the “social vandalism” of austerity should ensure that 99% of people live within a mile of a library, youth club or green space, a leading thinktank has said. The prime minister promised as part of his 10-year plan that England’s most deprived areas would have access to all three facilities by 2030, with every community getting them by 2036. Continue reading...",
-      "url": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
-      "published": "2026-12-29T05:00:42+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
-      "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
-      "published": "2026-12-29T05:00:40+00:00",
       "source": "theguardian.com"
     },
     {
@@ -186,7 +1104,7 @@
       "category": "investing",
       "category_label": "Investing",
       "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
-      "summary": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit key shipping routes",
+      "summary": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit critical shipping routes",
       "url": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
       "published": "2026-12-29T05:00:04+00:00",
       "source": "ft.com"
@@ -195,19 +1113,10 @@
       "category": "investing",
       "category_label": "Investing",
       "title": "Shell targeted in series of climate legal test cases",
-      "summary": "Oil and gas group has become the ‘central character’ in litigation, say experts",
+      "summary": "Oil and gas group has become ‘central character’ in litigation, say experts",
       "url": "https://www.ft.com/content/91002361-0c18-452a-bb6f-4acc71f083eb?syn-25a6b1a6=1",
       "published": "2026-12-29T05:00:03+00:00",
       "source": "ft.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-      "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA Get our breaking news email , free app or daily news podcast A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first time by the Australian federal police (AFP), which has warned not to be fooled by its name. The powdered, crystalline or liquid substance known as “Happy Water” is typically dissolved in drinks and, in the seized batch, was found to contain up to eight times the common dose of psychoactive drug MDMA. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
-      "published": "2026-12-29T04:57:00+00:00",
-      "source": "theguardian.com"
     },
     {
       "category": "sport",
@@ -217,24 +1126,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-29T04:45:25+00:00",
       "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-      "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone. A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet to be identified, were struck by the jetski at Altona beach, in Melbourne’s south-west, on Monday. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "published": "2026-12-29T03:55:55+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "At least three killed as powerful storm batters US east coast",
-      "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were killed on Monday in a powerful storm that hit the eastern seaboard, knocking down trees and power lines and pummeling the region with heavy snow, rain and winds that disrupted travel after the Christmas holiday. Two people were killed by a falling tree in rural Virginia early Monday, while a man was killed in a New York City suburb later in the day when a tree fell on his car and caused it to crash, authorities said. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
-      "published": "2026-12-29T03:38:53+00:00",
-      "source": "theguardian.com"
     },
     {
       "category": "health",
@@ -264,15 +1155,6 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
-      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-      "published": "2026-12-29T02:40:24+00:00",
-      "source": "theguardian.com"
-    },
-    {
       "category": "technology",
       "category_label": "Technology",
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -291,15 +1173,6 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T01:01:47+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "category": "investing",
       "category_label": "Investing",
       "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
@@ -307,33 +1180,6 @@
       "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
       "published": "2026-12-29T01:00:01+00:00",
       "source": "ft.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba , signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme, he refused to rule out furt",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "published": "2026-12-29T00:42:34+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "One person killed and others injured in California Sikh temple shooting",
-      "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities said. The shooting was reported at the temple, also known as a gurdwara, in French Camp, an incorporated community 25 miles north of Modesto, shortly after 5pm on Sunday, the San Joaquin county sheriff’s office said. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-      "published": "2026-12-29T00:34:30+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "How Canada is turning its cultural hits into a soft power play",
-      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T00:08:40+00:00",
-      "source": "feeds.bbci.co.uk"
     },
     {
       "category": "geopolitics",
@@ -354,156 +1200,12 @@
       "source": "ft.com"
     },
     {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Second seed Van Veen out after superb Gurney comeback",
-      "summary": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T23:10:35+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "category": "geopolitics",
       "category_label": "World affairs",
-      "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
-      "summary": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously Donald Trump signed a major veterans benefits package into law on Monday that will extend benefits and compensation for approximately 59,000 medically retired, combat-injured veterans , their families and caregivers. The Major Richard Star Take Care of America’s Veterans Act allows combat-wounded, medically retired veterans to receive retirement pay and disability compensation simultaneously. Previously, combat-injured retirees with under 20 years of service had to give up a portion of their military retirement pay when they also received vete",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
-      "published": "2026-12-28T22:58:25+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-      "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app or daily news podcast Australia has opposed Donald Trump’s missile strikes on Cuba and urged the two countries to resolve the dispute diplomatically. The US president said an overnight assault on a naval shipyard in Havana was aimed at eliminating drone and missile programs – and had been a success. Trump said additional strikes weren’t planned but that could change if Cuba retaliated . Continue reading...",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-      "published": "2026-12-28T22:24:45+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Football Daily",
-      "summary": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T21:55:00+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "US family killed in crash while driving wrongfully accused son home from jail",
-      "summary": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a car crash killed a man who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New York detention center. The man killed was Jordy Lopez, 26 – and he died in the crash alongside his parents and older brother. It later emerged that the late older brother, Roberto Lopez, was the suspect in the reported rape preceding the crash, authorities later said. Continue reading...",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-      "published": "2026-12-28T21:47:30+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T20:08:37+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T20:03:17+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Protest rallies are planned in several Australian cities after the US president, Donald Trump, celebrated “precision strikes” on Havana to “eliminate” Cuba’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "published": "2026-12-28T20:02:43+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "McParland hat-trick helps Northampton past Quins",
-      "summary": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T19:47:10+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-      "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The statement stopped short of condemning the US actions or accusing Donald Trump of violating international law, as France’s Emmanuel Macron has done. On Monday night, 43 MPs and peers wrote to the prime minister, Andy Burnham, and the foreign secretary, Ed Miliband, demanding the UK give its unequivocal condemnation. Continue reading...",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-      "published": "2026-12-28T19:41:14+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "London has had biggest exodus of residents among global capitals, says OECD",
-      "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s housing costs outweighed the benefits of its higher average income . Continue reading...",
-      "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-      "published": "2026-12-28T19:39:02+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T19:25:37+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "EFL preview: Goodbye or good riddance to 2026?",
-      "summary": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T19:25:13+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Stokesian Sonny shows he can handle the heat",
-      "summary": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T19:06:37+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T19:00:14+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T17:40:29+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Man Utd transfer stance could open door to Amad exit",
-      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T17:25:57+00:00",
+      "title": "How we got here: 7 moments that explain US-Cuba relations",
+      "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+      "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T19:52:02+00:00",
       "source": "feeds.bbci.co.uk"
     },
     {
@@ -518,15 +1220,6 @@
     {
       "category": "sport",
       "category_label": "Sport",
-      "title": "Horner in the running to be Ferrari team boss",
-      "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T16:25:32+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
       "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
       "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
@@ -536,26 +1229,8 @@
     {
       "category": "sport",
       "category_label": "Sport",
-      "title": "Tomasson will not 'throw away' Clement's Norwich work",
-      "summary": "Norwich City head coach Jon Dahl Tomasson pledges not to \"throw anything away\" from the \"great fundamental\" he has inherited from Philippe Clement.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T16:11:30+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Paul considering retirement after defeat by Doumbe",
-      "summary": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T16:05:27+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
       "title": "Sunderland great Kerr dies aged 79",
-      "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+      "summary": "As captain, Bobby Kerr led underdogs Sunderland to their famous 1973 FA Cup final victory against Leeds United.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T15:41:22+00:00",
       "source": "feeds.bbci.co.uk"
@@ -563,46 +1238,10 @@
     {
       "category": "sport",
       "category_label": "Sport",
-      "title": "Final Demand tears up the script in Savills Chase",
-      "summary": "Final Demand tears up the script on day three of the Leopardstown Christmas Festival to claim the Savills Chase.",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T15:37:18+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Fishery Lane claims shock 33-1 Welsh Grand National win",
-      "summary": "Outsider Fishery Lane wins the Welsh Grand National over the fences at Chepstow.",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T15:31:23+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Hibs hit with double stand closure over pyrotechnics displays",
+      "title": "Hibs hit with double stand closure over pyro displays",
       "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T15:30:19+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T14:47:15+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Why has the US launched an attack on Cuba?",
-      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T14:19:07+00:00",
       "source": "feeds.bbci.co.uk"
     },
     {
@@ -612,15 +1251,6 @@
       "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
       "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T14:16:14+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Bristol City given permission to hold talks with Ramsey",
-      "summary": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T13:18:45+00:00",
       "source": "feeds.bbci.co.uk"
     },
     {
@@ -669,39 +1299,12 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T12:07:00+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T12:02:20+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "category": "sport",
       "category_label": "Sport",
       "title": "The athlete who made history 11 seconds too late",
       "summary": "Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.",
       "url": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T11:14:28+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Former Portadown player Ferris dies aged 25",
-      "summary": "Former Portadown and Ballyclare Comrades player Callum Ferris dies at the age of 25.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm5yyez7eq1qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T11:11:38+00:00",
       "source": "feeds.bbci.co.uk"
     },
     {
@@ -750,15 +1353,6 @@
       "source": "theguardian.com"
     },
     {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "'Kuhn among Celtic wing targets' - gossip",
-      "summary": "Celtic are reportedly considering a move to bring back Nicolas Kuhn from Como, while former Rangers midfielder Ianis Hagi could sign for Europa League opponents Marseille.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T09:40:40+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "category": "geopolitics",
       "category_label": "World affairs",
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -783,15 +1377,6 @@
       "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
       "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T09:09:15+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "England call up spinner Leach for third Test",
-      "summary": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T09:00:58+00:00",
       "source": "feeds.bbci.co.uk"
     },
     {
@@ -840,15 +1425,6 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
-      "summary": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
-      "url": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T07:15:18+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "category": "geopolitics",
       "category_label": "World affairs",
       "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
@@ -873,15 +1449,6 @@
       "summary": "Yoganshi Bhatt is seeking private treatment at a hospital that specialises in women's health.",
       "url": "https://www.bbc.co.uk/news/articles/ckq6ee660yqeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T06:20:32+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "'Totally obsessed' Fabregas tipped for top as coach",
-      "summary": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T06:16:24+00:00",
       "source": "feeds.bbci.co.uk"
     },
     {
@@ -921,6 +1488,15 @@
       "source": "ft.com"
     },
     {
+      "category": "investing",
+      "category_label": "Investing",
+      "title": "OpenAI’s rocky road to IPO",
+      "summary": "ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valuation, its investors say",
+      "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+      "published": "2026-12-28T05:00:11+00:00",
+      "source": "ft.com"
+    },
+    {
       "category": "geopolitics",
       "category_label": "World affairs",
       "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
@@ -928,15 +1504,6 @@
       "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
       "published": "2026-12-28T05:00:10+00:00",
       "source": "theguardian.com"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Welsh rugby's reasons to be optimistic in 2027",
-      "summary": "If Welsh rugby taught us anything in 2026, it's that pessimism isn't always rewarded, writes Gareth Rhys Owen.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmgqq8d7y5glo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T04:28:56+00:00",
-      "source": "feeds.bbci.co.uk"
     },
     {
       "category": "business",
@@ -981,60 +1548,6 @@
       "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
       "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T00:20:31+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T23:56:04+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T23:21:56+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "How Rashford gave Man Utd something different in number nine role",
-      "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T23:21:05+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T23:01:46+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Should Arsenal's goal have been ruled out for handball?",
-      "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kai Havertz's goal for Arsenal at Crystal Palace.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T23:01:18+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T22:37:54+00:00",
       "source": "feeds.bbci.co.uk"
     },
     {
@@ -1083,69 +1596,6 @@
       "source": "feeds.bbci.co.uk"
     },
     {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Disasi header earns Palace deserved draw against Arsenal",
-      "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:32:28+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Rashford scores stunner as Man Utd beat Forest",
-      "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:32:23+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-      "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:32:14+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:32:06+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:30:29+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:30:23+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-      "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:11:37+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
       "category": "business",
       "category_label": "Business",
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -1171,456 +1621,6 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T19:13:56+00:00",
       "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T19:07:14+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-      "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facilities. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-      "published": "2026-12-27T18:18:58+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-      "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of the much-anticipated action film King decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu groups. Continue reading...",
-      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-      "published": "2026-12-27T18:09:21+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T17:51:10+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
-      "summary": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "published": "2026-12-27T17:13:32+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "investing",
-      "category_label": "Investing",
-      "title": "AI debt insurance cost surges to record level",
-      "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-      "published": "2026-12-27T17:00:00+00:00",
-      "source": "ft.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-      "published": "2026-12-27T16:48:23+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
-      "summary": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T16:40:12+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-      "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T16:20:12+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T16:09:39+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-      "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’ The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland’s incoming taoiseach said he would step up planning for reunification. Simon Harris, the tánaiste (deputy leader) who is to take over as taoiseach in late 2027 under the terms of the coalition deal, has said there is momentum towards unification. He said the Irish cabinet would be presented with new proposals for the “next natural step” towards constitutional change ",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
-      "published": "2026-12-27T15:25:24+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T13:34:38+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-      "published": "2026-12-27T12:44:01+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third-largest economy. “Look at the price of fuel and look at my ",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "published": "2026-12-27T11:27:19+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "health",
-      "category_label": "Health",
-      "title": "Why 2027 could be a bumpy year for NI's health service",
-      "summary": "As Northern Ireland prepares to head to the polls next year, what are the big challenges facing the health service?",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T09:28:35+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "The sky's the limit - what can you do with a school that cost £1?",
-      "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T09:22:35+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T09:13:58+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Five WSL players we should all know about for 2027",
-      "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T08:35:14+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T08:33:11+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "Record rush to court before no-fault evictions ended",
-      "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T08:03:38+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "The woman who went from bankruptcy to helping others with money woes",
-      "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T07:22:19+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "The parkour coach helping children find their courage",
-      "summary": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T07:20:53+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "New Manx scheme could pay landowners to help nature",
-      "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
-      "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T07:17:44+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-      "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party said. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-      "published": "2026-12-27T07:15:17+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "Beavers and their baby create new wetland habitat",
-      "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
-      "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T07:14:48+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "Rise in rare bird sightings part of climate change",
-      "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T07:08:19+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "Can putting away digital screens make for a happier life?",
-      "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T06:38:24+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "The basketball player who has a whole tribe watching him",
-      "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T06:16:51+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "investing",
-      "category_label": "Investing",
-      "title": "As Trump’s watchdogs step back, ambitious AGs step up",
-      "summary": "The president promised to gut business regulation but has decentralised it and empowered a group often referred to as ‘aspiring governors’",
-      "url": "https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1",
-      "published": "2026-12-27T05:00:21+00:00",
-      "source": "ft.com"
-    },
-    {
-      "category": "investing",
-      "category_label": "Investing",
-      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
-      "summary": "Stocks seen as protection against downturns have soared as the AI rally has unwound",
-      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-      "published": "2026-12-27T05:00:20+00:00",
-      "source": "ft.com"
-    },
-    {
-      "category": "investing",
-      "category_label": "Investing",
-      "title": "Private equity deal with corporate climate data group causes investor disquiet",
-      "summary": "Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect flow of information",
-      "url": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
-      "published": "2026-12-27T05:00:11+00:00",
-      "source": "ft.com"
-    },
-    {
-      "category": "investing",
-      "category_label": "Investing",
-      "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-      "summary": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
-      "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
-      "published": "2026-12-27T05:00:11+00:00",
-      "source": "ft.com"
-    },
-    {
-      "category": "investing",
-      "category_label": "Investing",
-      "title": "Hormuz attacks cause ‘catastrophic’ oil spills",
-      "summary": "Seabed pollution threatens food chain and commercial fish stocks",
-      "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
-      "published": "2026-12-27T05:00:11+00:00",
-      "source": "ft.com"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
-      "summary": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. For Sister Ranit and her fellow nuns, this small clothing enterprise is not simply a hobby; it signifies survival and resistance. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
-      "published": "2026-12-27T04:00:40+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Is the injury time out law flawed?",
-      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T00:10:58+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Donnarumma needs to be taken out of Man City team - Rooney",
-      "summary": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T00:10:52+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T00:03:03+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T23:41:23+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "geopolitics",
-      "category_label": "World affairs",
-      "title": "Korean food is having a global moment - but is struggling at home",
-      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T23:05:52+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "'You have to think to change something' - Maresca on Donnarumma error",
-      "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T23:02:03+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T21:16:32+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
-      "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T20:22:07+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Gomez unsure why he was asked to leave pitch",
-      "summary": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T20:19:36+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T18:08:04+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "sport",
-      "category_label": "Sport",
-      "title": "Everton need to find way out of run we're in - Moyes",
-      "summary": "David Moyes reacts to his side suffering a third-straight defeat in the Premier League, as Everton are beaten 2-0 by Sunderland at the Hill Dickinson Stadium.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T17:37:58+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-      "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T16:45:35+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "science",
-      "category_label": "Science",
-      "title": "US storm continues to disrupt holiday travel",
-      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T15:12:08+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "business",
-      "category_label": "Business",
-      "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
-      "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code. AI can perform tasks in a growing range of occupations. Most tasks perfo",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "published": "2026-12-26T13:00:23+00:00",
-      "source": "theguardian.com"
-    },
-    {
-      "category": "health",
-      "category_label": "Health",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T12:10:29+00:00",
-      "source": "feeds.bbci.co.uk"
-    },
-    {
-      "category": "education",
-      "category_label": "UK Education",
-      "title": "More than 12,000 assaults on school staff in five years",
-      "summary": "More than 170 assaults resulted in injuries that required the member of staff to take at least three days off work.",
-      "url": "https://www.bbc.co.uk/news/articles/c3wy02zej9ero?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T10:34:13+00:00",
-      "source": "feeds.bbci.co.uk"
     }
   ],
   "feed_errors": [
@@ -1631,10 +1631,6 @@
     {
       "feed": "https://www.ons.gov.uk/releasecalendar/rss",
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "feed": "https://www.nature.com/subjects/scientific-community.rss",
-      "error": "HTTP Error 503: Backend is unhealthy"
     }
   ],
   "note": "Headlines and excerpts are provided by the original RSS/Atom publishers."
